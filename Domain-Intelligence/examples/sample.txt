@@ -1,0 +1,4 @@
+example.com
+google.com
+xn--bad-actor-phishing-site-login.com
+notadomain

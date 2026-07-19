@@ -1,0 +1,26 @@
+[
+  {
+    "category": "domain",
+    "value": "example.com (tld=com)",
+    "source": "examples\\sample.txt",
+    "severity": "info"
+  },
+  {
+    "category": "domain",
+    "value": "google.com (tld=com)",
+    "source": "examples\\sample.txt",
+    "severity": "info"
+  },
+  {
+    "category": "suspicious_domain",
+    "value": "xn--bad-actor-phishing-site-login.com",
+    "source": "examples\\sample.txt",
+    "severity": "high"
+  },
+  {
+    "category": "invalid_domain",
+    "value": "notadomain",
+    "source": "examples\\sample.txt",
+    "severity": "low"
+  }
+]
